@@ -1,4 +1,4 @@
-# MEMO (DRAFT: Google search results still to be added)
+# MEMO
 
 **To:** Legislators in states without legal sports betting
 **From:** Luka Radovic
@@ -7,7 +7,7 @@
 
 ## Bottom line
 
-Residents of nearly every state can now trade sports contracts on their phones, whether or not the state legalized sports betting. **The bankruptcy data do not yet show whether gambling harm in the 11 states without legal betting is tracking the states that have it.** Since early 2025, consumer bankruptcy filings rose an estimated 3% more in those 11 states, but the plausible range runs from 4% less to 10% more. Legislators should not read this as evidence of safety. They should start measuring the problem now and extend help to prediction-market users, steps that do not depend on how the courts rule.
+Residents of nearly every state can now trade sports contracts on their phones, whether or not the state legalized sports betting. **The evidence so far is inconclusive, but it gives no sign that the 11 states without legal betting have been spared.** Compared with states where online betting is well established, their searches for gambling-addiction help grew an estimated 11% more after early 2025, and their consumer bankruptcy filings 3% more. Both estimates are uncertain enough to be chance, and neither can be pinned on prediction markets. Legislators should start measuring the problem now and extend help to prediction-market users, steps that do not depend on how the courts rule.
 
 ## Why this reaches states that said no
 
@@ -24,24 +24,32 @@ That delay matters. Sports contracts are less than two years old, so bankruptcie
 
 ## What the new analysis shows
 
-I compared nonbusiness bankruptcy filings in the 11 states without legal betting with 19 states and DC where online betting was running by January 2022, from 2022 through September 2026.
+I compared states without legal betting with 19 states and DC where online betting was running by January 2022. Searches run from January 2022 through November 2026, and nonbusiness bankruptcy filings through September 2026. Searches are the primary measure because they should respond faster.
 
-| Comparison | Extra growth in filings, no-betting states | 90% range |
+| Extra growth in no-betting states since early 2025 | Addiction-help searches (90% range) | Bankruptcy filings (90% range) |
 |---|---|---|
-| **Main estimate** | **+2.9%** | **-4.1% to +10.4%** |
-| 2025 only | +1.7% | -5.0% to +8.7% |
-| 2026 only | +4.6% | -4.2% to +14.3% |
-| Allowing each state its own trend | -0.5% | -4.3% to +3.4% |
+| **Main estimate** | **+11.0%** (-1.4% to +25.0%) | **+2.9%** (-4.1% to +10.4%) |
+| 2025 only | +7.3% (-2.9% to +18.6%) | +1.7% (-5.0% to +8.7%) |
+| 2026 only | +14.9% (-1.1% to +33.4%) | +4.6% (-4.2% to +14.3%) |
+| Allowing each state its own trend | +5.4% (-6.8% to +19.1%) | -0.5% (-4.3% to +3.4%) |
+
+Before grouping the states, I set a rule: call the two groups "similar" only if the whole range fell within 10% either way. Neither measure passes, and neither shows a statistically clear difference, so both results are inconclusive.
+
+**Searches.** The estimate leans toward faster growth in no-betting states, but the timing does not fit neatly. Most of the shift happened in July-December 2024, *before* sports contracts began. Measured from that point, the gap barely moved in 2025 and was 6.5% higher by July-November 2026, well within the margin of error (Figure 1). The search model uses eight no-betting states. Alaska, Hawaii and Idaho had too few searches in some periods, and including them where possible gives +8.3%.
+
+![Search event study](../output/fig3_search_event_study.png)
+
+*Figure 1. Gap in addiction-help searches, relative to July-December 2024.*
+
+**Interest in the platforms.** Searches for Kalshi were about as common in no-betting states (median score 37 of 100 in 2026) as in established online states (34).
+
+**Bankruptcy.** Total filings appear to pull away in no-betting states after 2025 (Figure 2). That is weak evidence, because those states were already growing faster before 2025, and the gap disappears once each state is allowed its own trend.
 
 ![Bankruptcy filings index](../output/fig1_bankruptcy_index.png)
 
-*Figure 1. Total filings by group. The table treats each state equally; this chart adds states together, so large states dominate. Texas filings grew 39%, the most of any large state in the group.*
+*Figure 2. Total filings by group. The table treats each state equally; this chart adds states together, so large states dominate. Texas filings grew 39%, the most of any large state in the group.*
 
-**How to read this.** Figure 1 appears to show no-betting states pulling away after 2025. That is weak evidence, because they were already growing faster before 2025, and the gap disappears once each state is allowed its own trend. I set a rule before running the analysis: call the groups "similar" only if the whole range fell within 10% either way. The main estimate narrowly misses, so the result is inconclusive.
-
-**What this cannot show.** Prediction markets opened almost everywhere at once, so no unaffected state exists to compare against. These figures cannot say how much harm prediction markets cause. Most bankruptcies have nothing to do with gambling, and the two groups differed before 2025 in ways a formal test detects (p = 0.009).
-
-**Google searches for addiction help:** *to be added. This is the primary measure because it should respond faster than bankruptcy.*
+**What this cannot show.** Prediction markets opened almost everywhere at once, so no unaffected state exists to compare against. These figures cannot say how much harm prediction markets cause. Google's scores show only how states moved relative to one another, not whether searches rose nationally, and people search for help for many reasons. Most bankruptcies have nothing to do with gambling, and bankruptcy trends in the two groups already differed before 2025 (p = 0.009).
 
 ## Recommendations
 
@@ -53,7 +61,7 @@ I compared nonbusiness bankruptcy filings in the 11 states without legal betting
 
 ## What would change this advice
 
-A clear rise in addiction-help searches in no-betting states, or a bankruptcy gap that persists through 2027, would justify stronger action. A Supreme Court decision would change which tools states have.
+If the search gap keeps widening through 2027, or a bankruptcy gap emerges that earlier trends do not explain, stronger action would be justified. A Supreme Court decision would change which tools states have.
 
 ---
 Methods, code and data: [README](../README.md) and [study design](../DESIGN.md).
