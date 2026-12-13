@@ -38,3 +38,13 @@ Event study against 2024Q4 with a joint pre-trend test; state-specific linear tr
 - [CBS Sports prediction-market tracker](https://www.cbssports.com/prediction/news/prediction-market-legal-states/), December 10, 2026
 
 The guides differ on Louisiana's launch (coded January 2022) and on whether online betting is currently operating in Delaware and Florida (both coded online, recent).
+
+## Addendum: Google search rules
+Written December 13, 2026, after receiving the exports and viewing the file headers (including each file's top three states) and the distribution of values by period, but **before** computing any result by state group.
+
+- **Search:** gambling addiction + gamblers anonymous + gambling help + gambling hotline. Ten half-year periods, the last ending November 30, 2026.
+- **Scale:** Google sets the top state in each period to 100. Taking logs and including period effects removes that scale, so the estimate reflects relative movement between groups, never the national level.
+- **Blanks:** the main model keeps only states with values in all ten periods. All available states are used as a check.
+- **January-June 2026 outlier:** one state scores 100 and the median is 20, so rounding is coarse. The period stays in the main model and is dropped as a check. A second check redraws every value within its rounding range 500 times.
+- **Base period:** July-December 2024. Other checks and the +/-10% rule are the same as for bankruptcy.
+- **Kalshi searches** are descriptive only: they show whether interest reached no-betting states.
